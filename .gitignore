@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+results/
+*.log
+submission_plan.md
